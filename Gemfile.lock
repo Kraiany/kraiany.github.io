@@ -167,12 +167,12 @@ GEM
       drb (~> 2.0)
       prism (>= 1.5, < 3)
     mutex_m (0.3.0)
-    nokogiri (1.19.8)
+    nokogiri (1.20.0)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
-    nokogiri (1.19.8-aarch64-linux-gnu)
+    nokogiri (1.20.0-aarch64-linux-gnu)
       racc (~> 1.4)
-    nokogiri (1.19.8-x86_64-linux-gnu)
+    nokogiri (1.20.0-x86_64-linux-gnu)
       racc (~> 1.4)
     oj (3.17.8)
       bigdecimal (>= 3.0)
@@ -294,7 +294,7 @@ DEPENDENCIES
   middleman-sitemap!
   middleman-sprockets (~> 4.0)
   mutex_m
-  nokogiri (= 1.19.8)
+  nokogiri (= 1.20.0)
   oj
   sass
   slim

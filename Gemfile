@@ -34,4 +34,4 @@ gem 'oj'
 gem 'execjs'
 
 gem 'sass'
-gem 'nokogiri', "1.19.8"
+gem 'nokogiri', "1.20.0"
